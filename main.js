@@ -207,7 +207,7 @@ reveal_sign_image(), //shows zombie's image
 function text_fades_in() {
     console.log("text_fades_in: description text fades in")
 } ,
-text_fades_in(), //shows zombie's text fading in
+text_fades_in() //shows zombie's text fading in
 ;
 
 const user = [
