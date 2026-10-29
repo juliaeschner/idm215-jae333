@@ -1,216 +1,14 @@
-console.log('The Zodiac Signs as Classic Monsters');
+console.log('The Zodiac Signs as Halloween Monsters');
 
-
-//frankenstein:
 
 function play_sign_sound() {
     console.log("play_sign_sound: plays the selected sign's audio clip")
 } 
-play_sign_sound() //plays frankenstein's audio clip
-
-function reveal_sign_image() {
-    console.log("reveal_sign_image: shows the selected sign's image")
-}
-reveal_sign_image() //shows frankenstein's image
-
-function text_fades_in() {
-    console.log("text_fades_in: description text fades in")
-}
-text_fades_in(), //shows frankenstein's text fading in
-
-
-//mummy:
-
-function play_sign_sound() {
-    console.log("play_sign_sound: plays the selected sign's audio clip")
-}
-play_sign_sound(), //plays mummy's audio clip
-        
-function reveal_sign_image() {
-    console.log("reveal_sign_image: shows the selected sign's image")
-} ,
-reveal_sign_image(), //shows mummy's image
-      
-function text_fades_in() {
-    console.log("text_fades_in: description text fades in")
-} ,
-text_fades_in(), //shows mummy's text fading in
-
-
-//werewolf:
-
-function play_sign_sound() {
-    console.log("play_sign_sound: plays the selected sign's audio clip")
-} ,
-play_sign_sound(), //plays werewolf's audio clip
-
-function reveal_sign_image() {
-    console.log("reveal_sign_image: shows the selected sign's image")
-} ,
-reveal_sign_image(), //shows werewolf's image
-
-function text_fades_in() {
-    console.log("text_fades_in: description text fades in")
-}
-text_fades_in(), //shows werewolf's text fading in
-
-
-//witch:
-
-function play_sign_sound() {
-    console.log("play_sign_sound: plays the selected sign's audio clip")
-} ,
-play_sign_sound(), //plays witch's audio clip
-        
-function reveal_sign_image() {
-    console.log("reveal_sign_image: shows the selected sign's image")
-} ,
-reveal_sign_image(), //shows witch's image
-      
-function text_fades_in() {
-    console.log("text_fades_in: description text fades in")
-} ,
-text_fades_in(), //shows witch's text fading in
-
-
-//vampire:
-
-function play_sign_sound() {
-    console.log("play_sign_sound: plays the selected sign's audio clip")
-} ,
-play_sign_sound(), //plays vampire's audio clip
-        
-function reveal_sign_image() {
-    console.log("reveal_sign_image: shows the selected sign's image")
-} ,
-reveal_sign_image(), //shows vampire's image
-      
-function text_fades_in() {
-    console.log("text_fades_in: description text fades in")
-} ,
-text_fades_in(), //shows vampire's text fading in
-
-
-//ghost:
-function play_sign_sound() {
-    console.log("play_sign_sound: plays the selected sign's audio clip")
-} ,
-play_sign_sound(), //plays ghost's audio clip
-
-function reveal_sign_image() {
-    console.log("reveal_sign_image: shows the selected sign's image")
-} ,
-reveal_sign_image(), //shows ghost's image
-
-function text_fades_in() {
-    console.log("text_fades_in: description text fades in")
-} ,
-text_fades_in(), //shows ghost's text fading in
-
-
-//ghoul:
-
-function play_sign_sound() {
-    console.log("play_sign_sound: plays the selected sign's audio clip")
-} ,
-play_sign_sound(), //plays ghoul's audio clip
-        
-function reveal_sign_image() {
-    console.log("reveal_sign_image: shows the selected sign's image")
-} ,
-reveal_sign_image(), //shows ghoul's image
-      
-function text_fades_in() {
-    console.log("text_fades_in: description text fades in")
-} ,
-text_fades_in(), //shows ghoul's text fading in
-
-
-//grim reaper:
-function play_sign_sound() {
-    console.log("play_sign_sound: plays the selected sign's audio clip")
-} ,
-play_sign_sound(), //plays grimreaper's audio clip
-
-function reveal_sign_image() {
-    console.log("reveal_sign_image: shows the selected sign's image")
-} ,
-reveal_sign_image(), //shows grimreaper's image
-
-function text_fades_in() {
-    console.log("text_fades_in: description text fades in")
-} ,
-text_fades_in(), //shows grimreaper's text fading in
-
-
-//demon:
-function play_sign_sound() {
-    console.log("play_sign_sound: plays the selected sign's audio clip")
-} ,
-play_sign_sound(), //plays demon's audio clip
-
-function reveal_sign_image() {
-    console.log("reveal_sign_image: shows the selected sign's image")
-} ,
-reveal_sign_image(), //shows demon's image
-
-function text_fades_in() {
-    console.log("text_fades_in: description text fades in")
-} ,
-text_fades_in(), //shows demon's text fading in
-
-
-//killer clown:
-function play_sign_sound() {
-    console.log("play_sign_sound: plays the selected sign's audio clip")
-} ,
-play_sign_sound(), //plays killer clown's audio clip
-
-function reveal_sign_image() {
-    console.log("reveal_sign_image: shows the selected sign's image")
-} ,
-reveal_sign_image(), //shows killer clown's image
-
-function text_fades_in() {
-    console.log("text_fades_in: description text fades in")
-} ,
-text_fades_in(), //shows killer clown's text fading in
-
-
-//skeleton:
-function play_sign_sound() {
-    console.log("play_sign_sound: plays the selected sign's audio clip")
-} ,
-play_sign_sound(), //plays skeleton's audio clip
-
-function reveal_sign_image() {
-    console.log("reveal_sign_image: shows the selected sign's image")
-} ,
-reveal_sign_image(), //shows skeleton's image
-
-function text_fades_in() {
-    console.log("text_fades_in: description text fades in")
-} ,
-text_fades_in(), //shows skeleton's text fading in
-
-//zombie:
-function play_sign_sound() {
-    console.log("play_sign_sound: plays the selected sign's audio clip")
-} ,
-play_sign_sound(), //plays zombie's audio clip
-        
-function reveal_sign_image() {
-    console.log("reveal_sign_image: shows the selected sign's image")
-} ,
-reveal_sign_image(), //shows zombie's image
-      
-function text_fades_in() {
-    console.log("text_fades_in: description text fades in")
-} ,
-text_fades_in() //shows zombie's text fading in
+play_sign_sound() //plays audio clip
 ;
 
-const user = [
+
+const zodiac_signs = [
      {
         name: "Aries: Frankenstein's Monster", 
         start_month: 3, 
@@ -241,8 +39,7 @@ const user = [
         end_day: 21,
         sound: 'audio/werewolf.mp3',
         image: 'images.werewolf.png',
-        description: 'Insert'
-            
+        description: 'Insert'    
      }, 
         
      {
@@ -265,8 +62,6 @@ const user = [
         sound: 'audio/vampire.mp3',
         image: 'images.vampire.png',
         description: 'Insert'
-
-        
      },
 
      {
@@ -348,17 +143,53 @@ const user = [
 
 ];
 
-console.log(zodiac_signs.length); //12
 
-console.log(zodiac_signs[0]); //Aries
-console.log(zodiac_signs[1]); //Taurus
-console.log(zodiac_signs[2]); //Gemini
-console.log(zodiac_signs[3]); //Cancer
-console.log(zodiac_signs[4]); //Leo
-console.log(zodiac_signs[5]); //Virgo
-console.log(zodiac_signs[6]); //Libra
-console.log(zodiac_signs[7]); //Scorpio
-console.log(zodiac_signs[8]); //Sagittarius
-console.log(zodiac_signs[9]); //Capricorn
-console.log(zodiac_signs[10]); //Aquarius
-console.log(zodiac_signs[11]); //Pisces
+const signDisplay = document.querySelector('#sign-display')
+
+for (const zodiac of zodiac_signs) {
+   const signElement = document.createElement('div');
+   signElement.textContent = zodiac.name;
+   signElement.classList.add('zodiac');
+   signDisplay.appendChild(signElement);
+   
+   input.value = ''
+}
+
+const date_input = document.querySelector('#date');
+const outputArea = document.querySelector('#output-area')
+
+function get_zodiac_sign(month, day) {
+    for (const zodiac of zodiac_signs) {
+        const in_start_month = month === zodiac.start_month && day >= zodiac.start_day;
+        const in_end_month = month === zodiac.end_month && day <= zodiac.end_day
+
+
+if (in_start_month || in_end_month) {
+    return zodiac.name
+}
+    }
+    return null;
+}
+
+
+
+
+console.log(get_zodiac_sign(6, 3)) 
+console.log(get_zodiac_sign(12, 29))
+console.log(get_zodiac_sign(1, 2))
+console.log(get_zodiac_sign(4, 12))
+
+// console.log(zodiac_signs.length); //12
+
+// console.log(zodiac_signs[0]); //Aries
+// console.log(zodiac_signs[1]); //Taurus
+// console.log(zodiac_signs[2]); //Gemini
+// console.log(zodiac_signs[3]); //Cancer
+// console.log(zodiac_signs[4]); //Leo
+// console.log(zodiac_signs[5]); //Virgo
+// console.log(zodiac_signs[6]); //Libra
+// console.log(zodiac_signs[7]); //Scorpio
+// console.log(zodiac_signs[8]); //Sagittarius
+// console.log(zodiac_signs[9]); //Capricorn
+// console.log(zodiac_signs[10]); //Aquarius
+// console.log(zodiac_signs[11]); //Pisces
